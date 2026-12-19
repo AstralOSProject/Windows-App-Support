@@ -1,0 +1,97 @@
+# Polish translation for astral-wine.
+msgid ""
+msgstr ""
+"Project-Id-Version: astral-wine\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 12:48+0100\n"
+"PO-Revision-Date: 2026-12-19 10:00+0100\n"
+"Last-Translator: AstralOS Project <maintainers@astralos.example>\n"
+"Language-Team: Polish\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/main.js:46
+msgid "Wine is not installed. It will be installed when you run a program."
+msgstr "Wine nie jest zainstalowany. Zostanie zainstalowany przy uruchomieniu programu."
+
+#: src/main.js:51
+msgid "Windows App Support"
+msgstr "Obsługa programów Windows"
+
+#: src/main.js:56
+msgid "Program"
+msgstr "Program"
+
+#: src/main.js:58
+msgid "Windows program"
+msgstr "Program Windows"
+
+#: src/main.js:59
+msgid "No program selected"
+msgstr "Nie wybrano programu"
+
+#: src/main.js:62
+msgid "Choose…"
+msgstr "Wybierz…"
+
+#: src/main.js:70
+msgid "Wine prefix"
+msgstr "Prefiks Wine"
+
+#: src/main.js:76
+msgid "Choose a prefix folder"
+msgstr "Wybierz folder prefiksu"
+
+#: src/main.js:86
+msgid "Run"
+msgstr "Uruchom"
+
+#: src/main.js:120
+msgid "Windows programs"
+msgstr "Programy Windows"
+
+#: src/main.js:123
+msgid "All files"
+msgstr "Wszystkie pliki"
+
+#: src/main.js:131
+msgid "Choose a Windows program"
+msgstr "Wybierz program Windows"
+
+#: src/main.js:148
+msgid "Choose a Wine prefix folder"
+msgstr "Wybierz folder prefiksu Wine"
+
+#: src/main.js:162
+msgid "Select a Windows program first."
+msgstr "Najpierw wybierz program Windows."
+
+#: src/main.js:169 src/main.js:188
+#, javascript-format
+msgid "Running %s…"
+msgstr "Uruchamianie %s…"
+
+#: src/main.js:176
+msgid "Wine is not installed. Installing…"
+msgstr "Wine nie jest zainstalowany. Instalowanie…"
+
+#: src/main.js:178
+msgid "Wine installation failed."
+msgstr "Instalacja Wine nie powiodła się."
+
+#: src/main.js:185
+msgid "Initializing Wine prefix…"
+msgstr "Inicjowanie prefiksu Wine…"
+
+#: src/main.js:194
+#, javascript-format
+msgid "Finished with exit code %d."
+msgstr "Zakończono z kodem %d."
+
+#~ msgid "Wine"
+#~ msgstr "Wine"
+
+#~ msgid "Output"
+#~ msgstr "Dane wyjściowe"

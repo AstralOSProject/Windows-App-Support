@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Windows App Support
+Comment=Run Windows programs with Wine
+Exec=astral-wine
+Icon=org.astralos.Wine
+Terminal=false
+Type=Application
+Categories=System;Utility;
+Keywords=wine;windows;exe;msi;
+StartupWMClass=org.astralos.Wine
+StartupNotify=true

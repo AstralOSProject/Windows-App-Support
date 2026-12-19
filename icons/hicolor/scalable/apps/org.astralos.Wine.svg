@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1932" height="1932" viewBox="0 0 1932 1932">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0069FF"/><stop offset="1" stop-color="#00C2E6"/></linearGradient>
+<linearGradient id="bag" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#D5F1F6"/><stop offset="1" stop-color="#F2FCFF"/></linearGradient>
+<linearGradient id="arrow" gradientUnits="userSpaceOnUse" x1="0" y1="840" x2="0" y2="1390"><stop offset="0" stop-color="#00BFE8"/><stop offset="1" stop-color="#0069FF"/></linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="35" stdDeviation="60" flood-color="#0050D0" flood-opacity=".45"/></filter>
+</defs>
+<path fill="url(#bg)" d="M0 650C0 450 0 335 45 240C90 155 150 90 235 45C330 0 450 0 650 0H1282C1482 0 1602 0 1697 45C1782 90 1842 155 1887 240C1932 335 1932 450 1932 650V1282C1932 1482 1932 1597 1887 1692C1842 1777 1782 1842 1697 1887C1602 1932 1482 1932 1282 1932H650C450 1932 330 1932 235 1887C150 1842 90 1777 45 1692C0 1597 0 1482 0 1282Z"/>
+<rect x="520" y="330" width="1000" height="900" rx="150" fill="#FFF" opacity=".4" transform="rotate(8 1020 780)"/>
+<rect filter="url(#shadow)" x="340" y="450" width="1252" height="1030" rx="170" fill="url(#bag)"/>
+<path fill="#BDEAF4" d="M340 620Q340 450 510 450H1422Q1592 450 1592 620V680H340Z"/>
+<g fill="#8CCBDD"><circle cx="500" cy="565" r="38"/><circle cx="615" cy="565" r="38"/><circle cx="730" cy="565" r="38"/></g>
+<rect x="440" y="800" width="300" height="560" rx="60" fill="#BDEAF4"/>
+<path fill="none" stroke="url(#arrow)" stroke-width="80" stroke-linecap="round" d="M900 870H1400M900 1070H1400M900 1270H1180"/></svg>

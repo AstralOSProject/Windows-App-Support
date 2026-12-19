@@ -1,0 +1,9 @@
+/* Windows App Support */
+
+window {
+  font-family: "Space Grotesk", "Cantarell", sans-serif;
+}
+
+.error {
+  color: @error_color;
+}

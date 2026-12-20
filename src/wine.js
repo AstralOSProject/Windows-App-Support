@@ -19,6 +19,24 @@ export function defaultPrefix() {
     return GLib.getenv('WINEPREFIX') || `${GLib.get_home_dir()}/.wine`;
 }
 
+// Windows versions the prefix can report (winecfg -v identifiers).
+export const WINDOWS_VERSIONS = [
+    {id: 'win7', label: 'Windows 7'},
+    {id: 'win10', label: 'Windows 10'},
+    {id: 'win11', label: 'Windows 11'},
+];
+export const DEFAULT_WINDOWS_VERSION = 'win10';
+
+/** Sets the Windows version reported by @prefix. */
+export async function setWindowsVersion(prefix, version, {onLine} = {}) {
+    if (!prefix || !version)
+        return 0;
+    return runCommand(['winecfg', '-v', version], {
+        env: {WINEPREFIX: prefix},
+        onLine,
+    });
+}
+
 /** Command that installs Wine from the AstralOS/Debian repositories. */
 export function installWineCommand() {
     return ['pkexec', 'apt-get', 'install', '-y', 'wine'];

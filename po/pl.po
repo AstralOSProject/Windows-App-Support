@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: astral-wine\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 12:48+0100\n"
+"POT-Creation-Date: 2026-12-20 15:28+0100\n"
 "PO-Revision-Date: 2026-12-19 10:00+0100\n"
 "Last-Translator: AstralOS Project <maintainers@astralos.example>\n"
 "Language-Team: Polish\n"
@@ -12,80 +12,85 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/main.js:46
+#: src/main.js:58
 msgid "Wine is not installed. It will be installed when you run a program."
-msgstr "Wine nie jest zainstalowany. Zostanie zainstalowany przy uruchomieniu programu."
+msgstr ""
+"Wine nie jest zainstalowany. Zostanie zainstalowany przy uruchomieniu "
+"programu."
 
-#: src/main.js:51
+#: src/main.js:63
 msgid "Windows App Support"
 msgstr "Obsługa programów Windows"
 
-#: src/main.js:56
+#: src/main.js:68
 msgid "Program"
 msgstr "Program"
 
-#: src/main.js:58
+#: src/main.js:70
 msgid "Windows program"
 msgstr "Program Windows"
 
-#: src/main.js:59
+#: src/main.js:71
 msgid "No program selected"
 msgstr "Nie wybrano programu"
 
-#: src/main.js:62
+#: src/main.js:74
 msgid "Choose…"
 msgstr "Wybierz…"
 
-#: src/main.js:70
+#: src/main.js:82
 msgid "Wine prefix"
 msgstr "Prefiks Wine"
 
-#: src/main.js:76
+#: src/main.js:88
 msgid "Choose a prefix folder"
 msgstr "Wybierz folder prefiksu"
 
-#: src/main.js:86
+msgid "Windows version"
+msgstr "Wersja Windows"
+
+#: src/main.js:105
 msgid "Run"
 msgstr "Uruchom"
 
-#: src/main.js:120
+#: src/main.js:157
 msgid "Windows programs"
 msgstr "Programy Windows"
 
-#: src/main.js:123
+#: src/main.js:160
 msgid "All files"
 msgstr "Wszystkie pliki"
 
-#: src/main.js:131
+#: src/main.js:168
 msgid "Choose a Windows program"
 msgstr "Wybierz program Windows"
 
-#: src/main.js:148
+#: src/main.js:185
 msgid "Choose a Wine prefix folder"
 msgstr "Wybierz folder prefiksu Wine"
 
-#: src/main.js:162
+#: src/main.js:199
 msgid "Select a Windows program first."
 msgstr "Najpierw wybierz program Windows."
 
-#: src/main.js:169 src/main.js:188
+#: src/main.js:206 src/main.js:229
 #, javascript-format
 msgid "Running %s…"
 msgstr "Uruchamianie %s…"
 
-#: src/main.js:176
+#: src/main.js:213
 msgid "Wine is not installed. Installing…"
 msgstr "Wine nie jest zainstalowany. Instalowanie…"
 
-#: src/main.js:178
+#: src/main.js:215
 msgid "Wine installation failed."
 msgstr "Instalacja Wine nie powiodła się."
 
-#: src/main.js:185
+#: src/main.js:222
 msgid "Initializing Wine prefix…"
 msgstr "Inicjowanie prefiksu Wine…"
 
-#: src/main.js:194
+#: src/main.js:235
 #, javascript-format
 msgid "Finished with exit code %d."
 msgstr "Zakończono z kodem %d."

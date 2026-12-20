@@ -9,7 +9,16 @@ import GObject from 'gi://GObject';
 import Gtk from 'gi://Gtk?version=4.0';
 
 import {_, _f} from './i18n.js';
-import {defaultPrefix, ensurePrefix, ensureWine, findWine, runWine} from './wine.js';
+import {
+    DEFAULT_WINDOWS_VERSION,
+    WINDOWS_VERSIONS,
+    defaultPrefix,
+    ensurePrefix,
+    ensureWine,
+    findWine,
+    runWine,
+    setWindowsVersion,
+} from './wine.js';
 
 const APP_ID = 'org.astralos.Wine';
 
@@ -81,6 +90,13 @@ class WineWindow extends Adw.ApplicationWindow {
         browseButton.connect('clicked', () => this._choosePrefix());
         this._prefixRow.add_suffix(browseButton);
         programGroup.add(this._prefixRow);
+
+        this._versionRow = new Adw.ComboRow({
+            title: _('Windows version'),
+            model: Gtk.StringList.new(WINDOWS_VERSIONS.map(v => v.label)),
+            selected: WINDOWS_VERSIONS.findIndex(v => v.id === DEFAULT_WINDOWS_VERSION),
+        });
+        programGroup.add(this._versionRow);
         page.add(programGroup);
 
         // --- Run ----------------------------------------------------------
@@ -205,6 +221,10 @@ class WineWindow extends Adw.ApplicationWindow {
             if (!GLib.file_test(prefix, GLib.FileTest.IS_DIR))
                 this._setStatus(_('Initializing Wine prefix…'), false);
             await ensurePrefix(prefix, {onLine});
+
+            const version = WINDOWS_VERSIONS[this._versionRow.get_selected()]?.id;
+            if (version)
+                await setWindowsVersion(prefix, version, {onLine});
 
             this._setStatus(_f('Running %s…', GLib.path_get_basename(this._executable)), false);
             const status = await runWine({

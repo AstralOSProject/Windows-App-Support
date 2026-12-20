@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: wine\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 15:28+0100\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/main.js:58
+msgid "Wine is not installed. It will be installed when you run a program."
+msgstr ""
+"Wine is niet geïnstalleerd. Het wordt geïnstalleerd wanneer je een programma "
+"uitvoert."
+
+#: src/main.js:63
+msgid "Windows App Support"
+msgstr "Ondersteuning voor Windows-apps"
+
+#: src/main.js:68
+msgid "Program"
+msgstr "Programma"
+
+#: src/main.js:70
+msgid "Windows program"
+msgstr "Windows-programma"
+
+#: src/main.js:71
+msgid "No program selected"
+msgstr "Geen programma geselecteerd"
+
+#: src/main.js:74
+msgid "Choose…"
+msgstr "Kiezen…"
+
+#: src/main.js:82
+msgid "Wine prefix"
+msgstr "Wine-prefix"
+
+#: src/main.js:88
+msgid "Choose a prefix folder"
+msgstr "Een prefixmap kiezen"
+
+msgid "Windows version"
+msgstr "Windows-versie"
+
+#: src/main.js:105
+msgid "Run"
+msgstr "Uitvoeren"
+
+#: src/main.js:157
+msgid "Windows programs"
+msgstr "Windows-programma's"
+
+#: src/main.js:160
+msgid "All files"
+msgstr "Alle bestanden"
+
+#: src/main.js:168
+msgid "Choose a Windows program"
+msgstr "Een Windows-programma kiezen"
+
+#: src/main.js:185
+msgid "Choose a Wine prefix folder"
+msgstr "Een Wine-prefixmap kiezen"
+
+#: src/main.js:199
+msgid "Select a Windows program first."
+msgstr "Kies eerst een Windows-programma."
+
+#: src/main.js:206 src/main.js:229
+#, javascript-format
+msgid "Running %s…"
+msgstr "%s wordt uitgevoerd…"
+
+#: src/main.js:213
+msgid "Wine is not installed. Installing…"
+msgstr "Wine is niet geïnstalleerd. Bezig met installeren…"
+
+#: src/main.js:215
+msgid "Wine installation failed."
+msgstr "Installatie van Wine is mislukt."
+
+#: src/main.js:222
+msgid "Initializing Wine prefix…"
+msgstr "Wine-prefix wordt geïnitialiseerd…"
+
+#: src/main.js:235
+#, javascript-format
+msgid "Finished with exit code %d."
+msgstr "Voltooid met afsluitcode %d."
